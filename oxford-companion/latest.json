@@ -1,15 +1,16 @@
 {
-  "versionCode": 31,
-  "versionName": "0.6.16",
-  "apkUrl": "https://github.com/Goodnessy/work-lib/releases/download/oxford-v0.6.16/OxfordCompanion-v0.6.16.apk",
-  "sha256": "f39e01660efdaa80523bf2599eb662daba4c3515872578beb5cefc89a8c1045b",
+  "versionCode": 32,
+  "versionName": "0.6.17",
+  "apkUrl": "https://github.com/Goodnessy/work-lib/releases/download/oxford-v0.6.17/OxfordCompanion-v0.6.17.apk",
+  "sha256": "a873e36706ec02dcec545f7de564258a9ab6843422d131e8b77760fa24c56606",
   "signerSha256": "c919e63bc4c12c5c8d9caf49a8d829bc54f7109c4f44c4e2b663d21e41ce82c0",
   "apkSizeBytes": 62244245,
   "releaseNotes": [
-    "修复：MP3 在加载准备中被查询时长触发 -38/0 播放器状态错误",
-    "播放稳定性：异步准备完成前不读取时长或调用控制接口",
-    "异常处理：安全释放播放器，不把状态错误解释成音频损坏",
-    "保持原有书库、屁屁侦探归组、封面识别和字幕历史"
+    "ISBN 识别成功：书籍封面提升至屏宽 70%，书名和音频状态清晰呈现，ISBN 缩为辅助信息",
+    "拍照识别成功：单本确认封面同样使用 70% 屏宽展示",
+    "相似书籍、未匹配候选与从封面选书：放大缩略图，封面选书改为每行两本",
+    "搜索结果：适度放大封面，保留多本浏览效率",
+    "仅调整视觉与布局，不改变识别、匹配、音频播放和书库数据"
   ],
-  "notes": "v0.6.16 修复 MP3 异步加载阶段的播放器非法状态错误（-38/0）。"
+  "notes": "v0.6.17 提高书籍封面辨认度，特别是扫码与拍照后的单本确认页面。"
 }
