@@ -1,16 +1,15 @@
 {
-  "versionCode": 32,
-  "versionName": "0.6.17",
-  "apkUrl": "https://github.com/Goodnessy/work-lib/releases/download/oxford-v0.6.17/OxfordCompanion-v0.6.17.apk",
-  "sha256": "a873e36706ec02dcec545f7de564258a9ab6843422d131e8b77760fa24c56606",
+  "versionCode": 33,
+  "versionName": "0.6.18",
+  "apkUrl": "https://github.com/Goodnessy/work-lib/releases/download/oxford-v0.6.18/OxfordCompanion-v0.6.18.apk",
+  "sha256": "dd60b8a74e6c3e4369be3494e74d05693e2d1612b02ee907f5299a006fddc092",
   "signerSha256": "c919e63bc4c12c5c8d9caf49a8d829bc54f7109c4f44c4e2b663d21e41ce82c0",
-  "apkSizeBytes": 62244245,
+  "apkSizeBytes": 62256643,
   "releaseNotes": [
-    "ISBN 识别成功：书籍封面提升至屏宽 70%，书名和音频状态清晰呈现，ISBN 缩为辅助信息",
-    "拍照识别成功：单本确认封面同样使用 70% 屏宽展示",
-    "相似书籍、未匹配候选与从封面选书：放大缩略图，封面选书改为每行两本",
-    "搜索结果：适度放大封面，保留多本浏览效率",
-    "仅调整视觉与布局，不改变识别、匹配、音频播放和书库数据"
+    "新增 4×2 快捷伴读小组件：彩色绘本与条码识别快捷入口",
+    "小组件显示当前书名，支持随机/顺序、播放/暂停、分类选择",
+    "牛津树扫描默认音频优先级：伴读 > 兔子妈妈 > 原版；保留手动切换",
+    "保留原有桌面小组件和已签名 OTA 通道"
   ],
-  "notes": "v0.6.17 提高书籍封面辨认度，特别是扫码与拍照后的单本确认页面。"
+  "notes": "v0.6.18 新增儿童快捷伴读小组件并优化牛津树音频默认选择。"
 }
