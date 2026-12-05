@@ -1,15 +1,15 @@
 {
-  "versionCode": 33,
-  "versionName": "0.6.18",
-  "apkUrl": "https://github.com/Goodnessy/work-lib/releases/download/oxford-v0.6.18/OxfordCompanion-v0.6.18.apk",
-  "sha256": "dd60b8a74e6c3e4369be3494e74d05693e2d1612b02ee907f5299a006fddc092",
+  "versionCode": 34,
+  "versionName": "0.6.19",
+  "apkUrl": "https://github.com/Goodnessy/work-lib/releases/download/oxford-v0.6.19/OxfordCompanion-v0.6.19.apk",
+  "sha256": "68fe3babb038baac3744db5e2283608627b6cd4519981b9fb44b48181fa62fce",
   "signerSha256": "c919e63bc4c12c5c8d9caf49a8d829bc54f7109c4f44c4e2b663d21e41ce82c0",
-  "apkSizeBytes": 62256643,
+  "apkSizeBytes": 62266526,
   "releaseNotes": [
-    "新增 4×2 快捷伴读小组件：彩色绘本与条码识别快捷入口",
-    "小组件显示当前书名，支持随机/顺序、播放/暂停、分类选择",
-    "牛津树扫描默认音频优先级：伴读 > 兔子妈妈 > 原版；保留手动切换",
-    "保留原有桌面小组件和已签名 OTA 通道"
+    "快捷伴读 4×2：统一蓝白底板、透明插画、简短识别文案，减少卡片和装饰",
+    "浅蓝迷你播放器：圆形播放/暂停、实时书名、真实副标题、黄色星星随机播放",
+    "独立下一首按钮：沿用 App 音频段及播放队列规则，不混用随机操作",
+    "保留原有识别入口、牛津树音频版本优先级、其他页面和 OTA 签名"
   ],
-  "notes": "v0.6.18 新增儿童快捷伴读小组件并优化牛津树音频默认选择。"
+  "notes": "v0.6.19 优化快捷伴读桌面小组件视觉比例与播放操作。"
 }
